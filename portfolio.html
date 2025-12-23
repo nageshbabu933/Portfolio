@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Projects by Nagesh Babu - portfolio grid of work.">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <title>Portfolio | My Portfolio</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container nav" role="navigation" aria-label="Primary">
+            <div class="logo"><a href="./index.html" aria-label="Go to Home">MY<span>PORT</span>FOLIO</a></div>
+            <nav>
+                <a href="./index.html">Home</a>
+                <a href="./about.html">About</a>
+                <a href="./skills.html">Skills</a>
+                <a class="active" href="./portfolio.html">Portfolio</a>
+                <a href="./contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section>
+            <h1 class="title">My Work</h1>
+            <div class="grid">
+                <a class="card" href="https://nageshfreezweb-933.netlify.app/" target="_blank" rel="noopener">
+                    <img src="./image/frelogo.png" alt="Freez project">
+                    <h3>Freez</h3>
+                </a>
+                <a class="card" href="https://nageshrbweb-933.netlify.app/" target="_blank" rel="noopener">
+                    <img src="./image/logorb.png" alt="RB Project">
+                    <h3>RB</h3>
+                </a>
+                <a class="card" href="https://nageshyotubeweb-933.netlify.app/" target="_blank" rel="noopener">
+                    <img src="./image/logou.jpeg" alt="YouTube UI clone">
+                    <h3>YouTube UI</h3>
+                </a>
+                <a class="card" href="https://nageshnetflixweb-933.netlify.app/" target="_blank" rel="noopener">
+                    <img src="./image/Netflix-Logo.png" alt="Netflix clone">
+                    <h3>Netflix Clone</h3>
+                </a>
+                <a class="card" href="https://nageshshaaadhiweb-933.netlify.app/" target="_blank" rel="noopener">
+                    <img src="./image/LOGO.png" alt="Shaadhi site">
+                    <h3>Shaadhi Site</h3>
+                </a>
+                <a class="card" href="https://nageshsurpriseweb-933.netlify.app/" target="_blank" rel="noopener">
+                    <img src="./image/surlogo.jpeg" alt="Surprise app">
+                    <h3>Surprise App</h3>
+                </a>
+                <a class="card" href="https://nageshthemesweb-933.netlify.app/" target="_blank" rel="noopener">
+                    <img src="./image/themes.jpeg" alt="Themes gallery">
+                    <h3>Themes</h3>
+                </a>
+                <a class="card" href="https://nageshspidyweb-933.netlify.app/" target="_blank" rel="noopener">
+                    <img src="./image/spidy.jpeg" alt="Spidy page">
+                    <h3>Spidy Page</h3>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">© <span id="year"></span> Nagesh Babu. All rights reserved.</div>
+    </footer>
+    <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
+
+
